@@ -395,22 +395,4 @@ LASTNAME_FIRSTNAME_exam/
     └── test_curl_commands.sh  # Curl test suite for the API
 ```
 
----
-
-## Appendix B: Submission Checklist
-
-- [x] `docker compose up -d` starts all containers
-- [ ] `sensor-events` topic exists with 3 partitions and RF=3
-- [ ] `python src/producer.py --count 200` sends messages
-- [ ] `spark-submit src/spark_pipeline.py` starts the pipeline
-- [ ] Three data lake zones contain files
-- [ ] API responds on `http://localhost:5000/api/v1/health`
-- [ ] All 6 endpoints are functional
-- [x] README.md contains all required sections
-- [x] requirements.txt is up to date
-- [x] No absolute user paths in the code
-- [ ] Zip archive named `LASTNAME_FIRSTNAME_exam.zip`
-
----
-
 Good luck and happy pipelining!
