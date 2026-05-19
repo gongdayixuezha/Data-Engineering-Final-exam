@@ -1,0 +1,2 @@
+sensor_type,mean,min,max,stddev,total_readings,anomaly_count,anomaly_rate_pct
+temperature,29.64,15.64,57.2,9.542,24,7,29.17

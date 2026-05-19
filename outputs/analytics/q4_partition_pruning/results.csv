@@ -1,0 +1,4 @@
+query,row_count,execution_time_sec
+full_scan,67,0.0602
+temperature_filtered,24,0.0744
+speedup_factor,0.81x,

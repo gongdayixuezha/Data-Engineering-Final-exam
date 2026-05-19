@@ -1,0 +1,2 @@
+sensor_type,mean,min,max,stddev,total_readings,anomaly_count,anomaly_rate_pct
+pressure,1011.368,982.23,1038.0,19.404,20,9,45.0

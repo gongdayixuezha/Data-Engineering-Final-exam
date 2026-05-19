@@ -1,0 +1,2 @@
+sensor_type,mean,min,max,stddev,total_readings,anomaly_count,anomaly_rate_pct
+humidity,62.783,34.12,94.75,19.23,23,2,8.7
